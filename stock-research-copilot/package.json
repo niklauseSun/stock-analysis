@@ -1,0 +1,19 @@
+{
+  "name": "stock-research-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "frontend:dev": "pnpm --dir frontend dev",
+    "frontend:build": "pnpm --dir frontend build",
+    "frontend:typecheck": "pnpm --dir frontend typecheck",
+    "mobile:dev": "pnpm --dir mobile start",
+    "mobile:typecheck": "pnpm --dir mobile typecheck",
+    "shared:typecheck": "pnpm --dir packages/shared typecheck"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "sharp",
+      "unrs-resolver"
+    ]
+  }
+}

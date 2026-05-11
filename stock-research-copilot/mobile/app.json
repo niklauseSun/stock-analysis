@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "股研 Copilot",
+    "slug": "stock-research-copilot-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "stockresearch",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F8FA"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
